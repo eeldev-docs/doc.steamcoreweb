@@ -10,7 +10,11 @@ const config = {
   url: 'https://steamcoreweb.eeldev.com',
   baseUrl: '/', 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
   favicon: 'img/eeldev_icon.png',
   organizationName: 'eeldev-docs', // Usually your GitHub org/user name.
   projectName: 'doc.steamcoreweb', // Usually your repo name.
@@ -36,12 +40,20 @@ const config = {
           //editUrl: 'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
         },
         
-        //blog: {
-        //  showReadingTime: true,
-        //  sortPosts: 'ascending'
-        //  // Please change this to your repo.
-          //editUrl: 'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-        //},
+        blog: {
+          path: 'changelog',
+          routeBasePath: 'changelog',
+          blogTitle: 'SteamCoreWeb Changelog',
+          blogDescription: 'Release notes for SteamCoreWeb',
+          blogSidebarTitle: 'Recent releases',
+          showReadingTime: false,
+          onUntruncatedBlogPosts: 'ignore',
+          feedOptions: {
+            type: 'rss',
+            title: 'SteamCoreWeb Changelog',
+            description: 'Release notes for SteamCoreWeb',
+          },
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },

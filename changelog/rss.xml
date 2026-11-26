@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>SteamCoreWeb Changelog</title>
+        <link>https://steamcoreweb.eeldev.com/changelog</link>
+        <description>Release notes for SteamCoreWeb</description>
+        <lastBuildDate>Tue, 27 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <item>
+            <title><![CDATA[SteamCore Web 2.0]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/2-0</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/2-0</guid>
+            <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">GENERAL<a href="https://steamcoreweb.eeldev.com/changelog/2-0#general" class="hash-link" aria-label="Direct link to GENERAL" title="Direct link to GENERAL" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>The publisher key can now be set with -SteamCoreWebKey= on the command line or the STEAMCOREWEB_KEY environment variable</strong></li>
+<li class="">Added Web Store Service with Get App List</li>
+<li class="">Added Web Wishlist Service with Get Wishlist and Get Wishlist Item Count</li>
+<li class="">Added Web Steam Web API Util with Get Server Info and Get Supported API List</li>
+<li class="">Added Web Workshop with Get Finalized Contributors, Get Item Daily Revenue, Get Contributors and Associate Workshop Items</li>
+<li class="">Added Get SDR Config, Update App Branch Description and Get Partner App List For Web API Key v2 to Web Apps</li>
+<li class="">Added Post Game Data Frame RTMP to Web Broadcast Service</li>
+<li class="">Added Get Trade Hold Durations and Get Trade Status to Web Econ Service</li>
+<li class="">Added Query By Fake IP to Web Game Servers Service</li>
+<li class="">Added Combine Item Stacks and Split Item Stack to Web Inventory Service</li>
+<li class="">Added Delete Leaderboard Score and Modify Leaderboard Score Multi to Web Leaderboards</li>
+<li class="">Added Get Lobby Data to Web Lobby Matchmaking Service</li>
+<li class="">Added Revoke Package to Web Steam User</li>
+<li class="">A warning is logged on startup if a publisher key is set in a client build</li>
+<li class="">API keys are <strong>masked</strong>in the log</li>
+<li class="">Debugging is now <strong>off by default</strong></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="breaking-changes">BREAKING CHANGES<a href="https://steamcoreweb.eeldev.com/changelog/2-0#breaking-changes" class="hash-link" aria-label="Direct link to BREAKING CHANGES" title="Direct link to BREAKING CHANGES" translate="no">​</a></h2>
+<ul>
+<li class="">Removed Get App List from Web Apps, use Get App List in Web Store Service instead</li>
+<li class="">Removed Enumerate User Published Files, use Query Files instead</li>
+<li class="">Removed Authenticate User, use Authenticate User Ticket instead</li>
+<li class="">Removed Decline Trade Offer, Cancel Trade Offer and Get Exported Assets For User, which Steam no longer supports</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.6.1]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-6-1</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-6-1</guid>
+            <pubDate>Wed, 17 Jun 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[WEB]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="web"><strong>WEB</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-6-1#web" class="hash-link" aria-label="Direct link to web" title="Direct link to web" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed a bug when generating Transaction Ids</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore 1.5.8]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/steamcore-1-5-8</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/steamcore-1-5-8</guid>
+            <pubDate>Wed, 17 Jun 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[WEB]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="web"><strong>WEB</strong><a href="https://steamcoreweb.eeldev.com/changelog/steamcore-1-5-8#web" class="hash-link" aria-label="Direct link to web" title="Direct link to web" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed a bug when generating Transaction Ids</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.6.0]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-6-0</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-6-0</guid>
+            <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[USER STATS]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="user-stats"><strong>USER STATS</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-6-0#user-stats" class="hash-link" aria-label="Direct link to user-stats" title="Direct link to user-stats" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed the language parameter in the GetSchemaForGame function</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.5.8]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-5-8</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-5-8</guid>
+            <pubDate>Mon, 20 Jan 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[INVENTORY]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="inventory"><strong>INVENTORY</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-5-8#inventory" class="hash-link" aria-label="Direct link to inventory" title="Direct link to inventory" translate="no">​</a></h2>
+<ul>
+<li class="">Added <strong>ItemQuantity</strong>parameter to <strong>AddItem</strong>function</li>
+<li class="">Fixed int64 values in <strong>ExchangeItem</strong> function</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.5.6, SteamCore 1.5.5.6]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-5-6</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-5-6</guid>
+            <pubDate>Mon, 08 Jul 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[APPS]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="apps"><strong>APPS</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-5-6#apps" class="hash-link" aria-label="Direct link to apps" title="Direct link to apps" translate="no">​</a></h2>
+<ul>
+<li class="">Added TimedTrialStatus_t callback</li>
+<li class="">Added NewUrlLaunchParameters_t callback</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-5-6#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed compile errors in <strong>FModifyItemsItem</strong></li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.5.5]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-5-5</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-5-5</guid>
+            <pubDate>Wed, 26 Jun 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-5-5#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed “<strong>ModifyItems</strong>” function</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="SteamCore Web 1.5.5 Blueprint screenshot" src="https://steamcoreweb.eeldev.com/assets/images/screenshot-2024-06-26-130826-c5b3ed69e2384056faa73a5ba897bcf5.png" width="803" height="607" class="img_ev3q"></p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.5.3]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-5-3</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-5-3</guid>
+            <pubDate>Mon, 04 Mar 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-5-3#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added missing Game Server Service functions</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.5.2]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-5-2</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-5-2</guid>
+            <pubDate>Wed, 21 Feb 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-5-2#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed URLs when using spaces in description names etc.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.4.8]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-4-8</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-4-8</guid>
+            <pubDate>Fri, 08 Apr 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-4-8#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added Unreal Engine 5 support</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.4.6]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-4-6</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-4-6</guid>
+            <pubDate>Sun, 09 Jan 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-4-6#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed <strong>DeleteLeaderboard</strong>not sending the AppId to steam correctly</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.4.5]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-4-5</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-4-5</guid>
+            <pubDate>Sat, 09 Oct 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-4-5#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed compiling for UE5 Early Access 2</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.2.0]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-2-0</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-2-0</guid>
+            <pubDate>Fri, 25 Dec 2020 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>General</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-2-0#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added <strong>Mac</strong> support</li>
+<li class="">Added <strong>Android</strong> support</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.1.6]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-1-6</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-1-6</guid>
+            <pubDate>Thu, 03 Dec 2020 00:00:00 GMT</pubDate>
+            <description><![CDATA[General]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>General</strong><a href="https://steamcoreweb.eeldev.com/changelog/1-1-6#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">Added UE 4.26 compability</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.15]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-15</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-15</guid>
+            <pubDate>Mon, 01 Jun 2020 00:00:00 GMT</pubDate>
+            <description><![CDATA[- Bug fixes]]></description>
+            <content:encoded><![CDATA[<ul>
+<li class="">Bug fixes</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.13]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-13</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-13</guid>
+            <pubDate>Tue, 05 May 2020 00:00:00 GMT</pubDate>
+            <description><![CDATA[- Added UE4.25 Compability]]></description>
+            <content:encoded><![CDATA[<ul>
+<li class="">Added UE4.25 Compability</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[SteamCore Web 1.12]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/1-12</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/1-12</guid>
+            <pubDate>Mon, 20 Apr 2020 00:00:00 GMT</pubDate>
+            <description><![CDATA[- Renamed some conflicting delegate names]]></description>
+            <content:encoded><![CDATA[<ul>
+<li class="">Renamed some conflicting delegate names</li>
+<li class="">Renamed <strong>GetEnumAsString</strong> function</li>
+<li class="">Fixed packaging with <strong>Nativization</strong> enabled</li>
+</ul>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

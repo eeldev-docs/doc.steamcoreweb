@@ -4,10 +4,21 @@
         <title>SteamCoreWeb Changelog</title>
         <link>https://steamcoreweb.eeldev.com/changelog</link>
         <description>Release notes for SteamCoreWeb</description>
-        <lastBuildDate>Tue, 27 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[SteamCore Web 2.0.1]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/2-0-1</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/2-0-1</guid>
+            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[WEB]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="web"><strong>WEB</strong><a href="https://steamcoreweb.eeldev.com/changelog/2-0-1#web" class="hash-link" aria-label="Direct link to web" title="Direct link to web" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed Make Transaction Id returning values larger than a uint64, which Steam clamped to 18446744073709551615 and caused Init Txn to fail with a duplicate order id. IDs are now unique 63-bit values</li>
+</ul>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[SteamCore Web 2.0]]></title>
             <link>https://steamcoreweb.eeldev.com/changelog/2-0</link>

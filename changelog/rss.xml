@@ -4,10 +4,35 @@
         <title>SteamCoreWeb Changelog</title>
         <link>https://steamcoreweb.eeldev.com/changelog</link>
         <description>Release notes for SteamCoreWeb</description>
-        <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[SteamCore Web 2.0.2]]></title>
+            <link>https://steamcoreweb.eeldev.com/changelog/2-0-2</link>
+            <guid>https://steamcoreweb.eeldev.com/changelog/2-0-2</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general">GENERAL<a href="https://steamcoreweb.eeldev.com/changelog/2-0-2#general" class="hash-link" aria-label="Direct link to GENERAL" title="Direct link to GENERAL" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>HTTP errors are now reported correctly. Any response outside 2xx (bad key, rate limit, server error) now returns Was Successful = false, and the response body is still passed to the callback</strong></li>
+<li class="">The request timeout is now counted from when the request is sent instead of when it was queued, and timed out requests are cancelled</li>
+<li class="">The Async Task Timeout setting is clamped to 5-60 seconds</li>
+<li class="">An empty API key now falls back to the project key (command line, environment variable or settings)</li>
+<li class="">Parameters that must be unsigned 64-bit numbers are validated, and invalid values are skipped with a warning in the log</li>
+<li class="">Float list parameters are now sent with full precision</li>
+<li class="">Fixed a build error on UE 6 caused by the DeveloperSettings module condition</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="web">WEB<a href="https://steamcoreweb.eeldev.com/changelog/2-0-2#web" class="hash-link" aria-label="Direct link to WEB" title="Direct link to WEB" translate="no">​</a></h2>
+<ul>
+<li class="">Fixed Resolve Vanity URL sending the wrong url_type. The selected type is now sent as 1 (Individual), 2 (Group) or 3 (Official Game Group)</li>
+<li class="">Fixed Get App Price Info, Get Player Summaries, Get Player Bans, Get News For App and Get News For App Authed sending a leading comma in their lists</li>
+<li class="">Fixed Up To Date Check calling the partner host instead of the public Web API host</li>
+<li class="">Fixed the JSON helpers overflowing on numbers above 2147483647. The string value now keeps the full integer text</li>
+<li class="">Updated Get Report to v5, Query Txn to v3 and Get User Agreement Info to v2 in Web Micro Txn</li>
+</ul>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[SteamCore Web 2.0.1]]></title>
             <link>https://steamcoreweb.eeldev.com/changelog/2-0-1</link>

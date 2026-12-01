@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[4493],{2976:e=>{e.exports=JSON.parse('{"metadata":{"permalink":"/changelog/page/2","page":2,"postsPerPage":10,"totalPages":2,"totalCount":19,"previousPage":"/changelog","blogDescription":"Release notes for SteamCoreWeb","blogTitle":"SteamCoreWeb Changelog"}}')}}]);

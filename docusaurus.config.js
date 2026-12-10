@@ -54,6 +54,9 @@ const config = {
             description: 'Release notes for SteamCoreWeb',
           },
         },
+        googleTagManager: {
+          containerId: 'GTM-WPW9HNFP',
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
